@@ -13,7 +13,7 @@ export interface FavoriteDTO {
 })
 export class FavoriteService {
   private http = inject(HttpClient);
-  private apiUrl = 'http://localhost:8089/api/favorites';
+  private apiUrl = 'https://backendph-production.up.railway.app/api/favorites';
 
   listarFavoritos(): Observable<FavoriteDTO[]> {
     return this.http.get<FavoriteDTO[]>(this.apiUrl);

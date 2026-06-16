@@ -7,7 +7,7 @@ import { IngredientDTO } from '../models/admin.interface';
   providedIn: 'root'
 })
 export class IngredientService {
-  private apiUrl = 'http://localhost:8089/api';
+  private apiUrl = 'https://backendph-production.up.railway.app/api';
   private httpOptions = {
     headers: new HttpHeaders({
       'Content-Type': 'application/json'

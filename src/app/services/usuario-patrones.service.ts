@@ -29,7 +29,7 @@ export interface PatronesInfo {
   providedIn: 'root'
 })
 export class UsuarioPatronesService {
-  private apiUrl = 'http://localhost:8089/api/usuarios/patrones';
+  private apiUrl = 'https://backendph-production.up.railway.app/api/usuarios/patrones';
   private httpOptions = {
     headers: new HttpHeaders({ 'Content-Type': 'application/json' })
   };

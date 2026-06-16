@@ -7,7 +7,7 @@ import { PaymentMethodDTO } from '../models/payment-method.interface';
   providedIn: 'root'
 })
 export class PaymentMethodService {
-  private apiUrl = 'http://localhost:8089/api/payment-methods';
+  private apiUrl = 'https://backendph-production.up.railway.app/api/payment-methods';
   private httpOptions = {
     headers: new HttpHeaders({ 'Content-Type': 'application/json' })
   };

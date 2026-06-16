@@ -19,7 +19,7 @@ export interface Extra {
   providedIn: 'root'
 })
 export class ExtraService {
-  private apiUrl = 'http://localhost:8089/api/extras';
+  private apiUrl = 'https://backendph-production.up.railway.app/api/extras';
 
   constructor(private http: HttpClient) {}
 

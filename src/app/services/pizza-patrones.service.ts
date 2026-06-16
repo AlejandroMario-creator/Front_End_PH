@@ -10,7 +10,7 @@ import { PizzaDTO } from '../models/pizza.interface';
   providedIn: 'root'
 })
 export class PizzaPatronesService {
-  private apiUrl = 'http://localhost:8089/api/pizzas/patrones';
+  private apiUrl = 'https://backendph-production.up.railway.app/api/pizzas/patrones';
 
   constructor(private http: HttpClient) { }
 

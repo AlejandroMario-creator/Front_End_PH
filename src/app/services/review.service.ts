@@ -7,7 +7,7 @@ import { ReviewDTO } from '../models/admin.interface';
   providedIn: 'root'
 })
 export class Review {
-  private apiUrl = 'http://localhost:8089/api';
+  private apiUrl = 'https://backendph-production.up.railway.app/api';
   private httpOptions = {
     headers: new HttpHeaders({ 'Content-Type': 'application/json' })
   };

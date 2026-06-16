@@ -29,7 +29,7 @@ export interface Promotion {
   providedIn: 'root'
 })
 export class PromocionService {
-  private apiUrl = 'http://localhost:8089/api/promociones';
+  private apiUrl = 'https://backendph-production.up.railway.app/api/promociones';
 
   constructor(private http: HttpClient) {}
 

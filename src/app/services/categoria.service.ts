@@ -7,7 +7,7 @@ import { CategoryDTO } from '../models/pizza.interface';
   providedIn: 'root'
 })
 export class CategoriaService {
-  private apiUrl = 'http://localhost:8089/api/categories';
+  private apiUrl = 'https://backendph-production.up.railway.app/api/categories';
   private httpOptions = {
     headers: new HttpHeaders({ 'Content-Type': 'application/json' })
   };

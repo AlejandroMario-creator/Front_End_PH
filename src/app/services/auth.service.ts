@@ -13,7 +13,7 @@ export interface User extends UsuarioDTO {}
   providedIn: 'root'
 })
 export class AuthService {
-  private apiUrl = 'http://localhost:8089/api';
+  private apiUrl = 'https://backendph-production.up.railway.app/api';
   private currentUserSubject = new BehaviorSubject<User | null>(null);
   public currentUser$ = this.currentUserSubject.asObservable();
   private refreshTokenSubscription?: Subscription;

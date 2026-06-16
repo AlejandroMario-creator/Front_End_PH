@@ -15,7 +15,7 @@ export interface AddressDTO {
 
 @Injectable({ providedIn: 'root' })
 export class AddressService {
-  private readonly apiUrl = 'http://localhost:8089/api/addresses';
+  private readonly apiUrl = 'https://backendph-production.up.railway.app/api/addresses';
 
   constructor(private http: HttpClient) {}
 
